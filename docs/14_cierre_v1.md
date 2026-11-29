@@ -105,7 +105,7 @@ Criterios de aceptación:
 
 Prioridad propuesta: Should. Estimación inicial: 3 SP. Iteración propuesta: Sprint 3.
 
-Issue: pendiente de crear en GitHub y enlazar aquí. Esta historia no se incluye en la fotografía ni en las métricas del Sprint 2.
+Issue: [#23 — Consultar el cargo antes de confirmar una cancelación](https://github.com/Fedemaster11/apartalo-barberia-filo/issues/23).
 
 ## Parte C — Retrospectiva del Sprint 2 · 🎩 SM
 
