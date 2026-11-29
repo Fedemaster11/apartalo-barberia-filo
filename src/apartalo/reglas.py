@@ -39,8 +39,18 @@ def calcular_cargo_cancelacion(total, horas_anticipacion, no_show=False):
     if horas_anticipacion >= 24:
         return 0
     
+
 def puede_reservar(citas_cliente_dia, citas_mismo_horario):
+    if type(citas_cliente_dia) is not int or type(citas_mismo_horario) is not int:
+        raise ValueError("Las cantidades de citas deben ser enteros")
+
+    if citas_cliente_dia < 0 or citas_mismo_horario < 0:
+        raise ValueError("Las cantidades de citas no pueden ser negativas")
+
     if citas_cliente_dia >= 1:
+        return False
+
+    if citas_mismo_horario >= 3:
         return False
 
     return True
