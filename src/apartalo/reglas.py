@@ -34,7 +34,7 @@ def calcular_cargo_cancelacion(total, horas_anticipacion, no_show=False):
         return total
 
     if 2 <= horas_anticipacion < 24:
-        return total * 0.5
+        return round(total * 0.3, 2)
 
     if horas_anticipacion >= 24:
         return 0
