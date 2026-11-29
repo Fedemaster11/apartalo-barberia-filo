@@ -78,24 +78,22 @@ Se conserva el escenario de no-show con un cargo del 100 %.
 
 🎩 Desarrollador
 
-| Total (MXN) | Horas de anticipación | Esperado antes del aviso | Esperado ahora | ¿Mi código actual pasaría? (predicción) | Resultado real |
+| Total (MXN) | Horas de anticipación | Esperado antes del aviso | Esperado ahora | Predicción | Resultado real en ROJO |
 |---|---|---|---|---|---|
-| $200 | 1 | $200 | $200 | ✅ | Pendiente |
-| $200 | 1.99 | $200 | $200 | ✅ | Pendiente |
-| $200 | 2 | $100 | $60 | ❌ | Pendiente |
-| $200 | 2.01 | $100 | $60 | ❌ | Pendiente |
-| $200 | 23 | $100 | $60 | ❌ | Pendiente |
-| $200 | 23.99 | $100 | $60 | ❌ | Pendiente |
-| $200 | 24 | $0 | $0 | ✅ | Pendiente |
-| $200 | 24.01 | $0 | $0 | ✅ | Pendiente |
-| $200 | 48 | $0 | $0 | ✅ | Pendiente |
+| $200 | 1 | $200 | $200 | ✅ | ✅ $200 |
+| $200 | 1.99 | $200 | $200 | ✅ | ✅ $200 |
+| $200 | 2 | $100 | $60 | ❌ | ❌ $100 |
+| $200 | 2.01 | $100 | $60 | ❌ | ❌ $100 |
+| $200 | 23 | $100 | $60 | ❌ | ❌ $100 |
+| $200 | 23.99 | $100 | $60 | ❌ | ❌ $100 |
+| $200 | 24 | $0 | $0 | ✅ | ✅ $0 |
+| $200 | 24.01 | $0 | $0 | ✅ | ✅ $0 |
+| $200 | 48 | $0 | $0 | ✅ | ✅ $0 |
 
-Predigo que cuatro casos fallarán porque el código actual todavía aplica el 50 % de penalización dentro del intervalo de 2 a menos de 24 horas.
+Se confirmaron las nueve predicciones de la tabla FIT. Los cuatro casos previstos como fallidos devolvieron $100 en lugar de $60.
 
-Los resultados reales se completarán después de ejecutar pytest en el Ejercicio 3.
+Después de corregir el código, las 28 pruebas pasaron correctamente.
 
-## 9.6 Reflexión: ¿por qué en cascada sería caro?
-
-En cascada, este cambio podría obligarnos a regresar a las fases de análisis, diseño y pruebas, generando retrabajo. En ágil podemos incorporar el cambio como una historia nueva y modificar únicamente los componentes afectados.
-
-Esto refleja el valor del manifiesto ágil "respuesta ante el cambio sobre seguir un plan". Además, las pruebas existentes permiten verificar que el cambio no rompe las demás reglas.
+- Commit ROJO: [5ae6d78](https://github.com/Fedemaster11/apartalo-barberia-filo/commit/5ae6d78).
+- Commit VERDE: [f95ec7e](https://github.com/Fedemaster11/apartalo-barberia-filo/commit/f95ec7e).
+- Resultados detallados: [TDD del Sprint 2](11_tdd_sprint2.md).
