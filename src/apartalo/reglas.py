@@ -38,3 +38,9 @@ def calcular_cargo_cancelacion(total, horas_anticipacion, no_show=False):
 
     if horas_anticipacion >= 24:
         return 0
+    
+def puede_reservar(citas_cliente_dia, citas_mismo_horario):
+    if citas_cliente_dia >= 1:
+        return False
+
+    return True
