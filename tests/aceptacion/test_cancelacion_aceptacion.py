@@ -1,3 +1,4 @@
+
 import pytest
 
 from apartalo.reglas import calcular_cargo_cancelacion
@@ -8,15 +9,19 @@ from apartalo.reglas import calcular_cargo_cancelacion
     "total, horas_anticipacion, cargo_esperado",
     [
         (200, 48, 0),
+        (200, 24.01, 0),
         (200, 24, 0),
-        (200, 23, 100),
-        (200, 2, 100),
+        (200, 23.99, 60),
+        (200, 23, 60),
+        (200, 2.01, 60),
+        (200, 2, 60),
+        (200, 1.99, 200),
         (200, 1, 200),
     ],
 )
 def test_cargo_por_cancelacion(total, horas_anticipacion, cargo_esperado):
     # Dado
-    # que una cita tiene un total y faltan ciertas horas para la cita
+    # Una cita con un total y determinadas horas de anticipacion
 
     # Cuando
     cargo = calcular_cargo_cancelacion(total, horas_anticipacion)
