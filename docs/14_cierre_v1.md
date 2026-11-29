@@ -68,8 +68,10 @@ La consulta excluye las épicas, los elementos Wont y los elementos liberados. L
 **Interpretación:**
 
 - **¿Mejoré del Sprint 1 al Sprint 2?** Sí. La velocidad registrada aumentó de 3 a 13 SP, y el cumplimiento pasó de 17.65 % a 43.33 %, una mejora de 25.68 puntos porcentuales. Sin embargo, quedaron pendientes 17 de los 30 puntos comprometidos. La estimación del alcance sigue siendo demasiado optimista. El tiempo de ciclo registrado aumentó de 1.00 a 7.67 días, aunque la comparación está condicionada por las fechas del tablero y el cierre tardío.
-- **¿El pronóstico del Ejercicio 2 se parece al de la consulta e)?** No necesariamente. La planeación inicial utilizó 3 SP por sprint y dejó pendiente el refinamiento de las historias de 5 SP para definir líneas de corte. La consulta e) utiliza 13 SP por sprint. Como comparación de sensibilidad sobre el mismo backlog actual, 44 / 3 = 14.67, es decir, al menos 15 sprints frente a 4 con la nueva velocidad. Esto no sustituye el pronóstico por líneas de corte del Ejercicio 2, que debe completarse por separado. Ambos cálculos dependen de la capacidad, el tamaño de las historias y los elementos sin estimar.
+, el tamaño de las historias y los elementos sin estimar.
 
+
+- **¿El pronóstico del Ejercicio 2 se parece al de la consulta e)?** No. El pronóstico inicial utilizó una velocidad de 3 SP por sprint y estimó 10 sprints adicionales para los 27 puntos restantes, respetando las líneas de corte y el orden de prioridad. Al cierre del Sprint 2 quedaron 44 SP pendientes, incluyendo 17 SP no entregados. La nueva velocidad registrada de 13 SP permite estimar un mínimo de cuatro sprints adicionales por volumen de puntos. La diferencia se explica por la actualización de la velocidad y del trabajo restante. Ambos pronósticos excluyen los elementos sin estimar.
 ## Parte B — Revisión del Sprint 2 · 🎩 PO
 
 La revisión se realiza con el sombrero de PO, como si fuera Don Rogelio, dentro del alcance académico de reglas de negocio en Python y pruebas automatizadas. No representa una aceptación real de un cliente externo ni la liberación de una aplicación de producción.
@@ -136,7 +138,8 @@ Issue: [#23 — Consultar el cargo antes de confirmar una cancelación](https://
 
 ## Parte D — La versión 1.0 · 🎩 desarrollador
 
-- [CHANGELOG.md](../CHANGELOG.md): pendiente de completar y verificar. Debe registrar v0.1 (entrega de #16 y base técnica de R1/R2) y v1.0 (R3, cambio de R2 y simulación RNF), distinguiendo los elementos aceptados de los pendientes.
+- [CHANGELOG.md](../CHANGELOG.md): actualizado con las entregas, cambios, resultados y pendientes de las versiones v0.1 y v1.0.
+
 - Último resultado documentado: `51 passed in 0.30s`. Debe ejecutarse nuevamente `pytest` antes de etiquetar la versión.
 - Tag `v1.0`: pendiente de creación y publicación después de completar la documentación y verificar las pruebas.
 - [Página de tags del repositorio](https://github.com/Fedemaster11/apartalo-barberia-filo/tags).

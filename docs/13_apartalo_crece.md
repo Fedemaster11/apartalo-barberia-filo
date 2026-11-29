@@ -170,25 +170,33 @@ Los demás equipos verificarían mediante pruebas de regresión que sus polític
 
 Así se atendería la solicitud de Don Rogelio sin afectar a los otros siete clientes.
 
+
 ## 13.4 La colaboración, con mis datos
 
 | Medición | Operación | Resultado |
 |---|---|---|
-| Velocidad del periodo, Sprint 1 | 3 ÷ 17 | 17.65 % |
-| Velocidad del periodo, Sprint 2 | 13 ÷ 30 | 43.33 % (provisional) |
-| Velocidad del periodo completo | (3 + 13) ÷ (17 + 30) | 34.04 % (provisional) |
+| Velocidad del periodo, Sprint 1 | 3 / 17 | 17.65 % |
+| Velocidad del periodo, Sprint 2 | 13 / 30 | 43.33 % |
+| Velocidad del periodo completo | (3 + 13) / (17 + 30) | 34.04 % |
 | PO–cliente (0 a 10) | Evaluación hipotética del cliente | 8/10 |
 | Equipo–cliente (1 a 10) | Evaluación hipotética del cliente | 7/10 |
 
-Los 13 puntos provisionales del Sprint 2 corresponden a las historias #22, #8 y #9, con 3, 5 y 5 puntos respectivamente.
+Los resultados corresponden a las consultas SQL ejecutadas sobre las dos fotografías del tablero.
 
-Estas historias cuentan con evidencia técnica mediante código, pruebas automatizadas y commits.
+La velocidad aumentó de 3 a 13 puntos de historia y el cumplimiento mejoró 25.68 puntos porcentuales.
 
-No contabilizo todavía el requisito no funcional #19 como completamente entregado, porque su prueba corresponde a una simulación del núcleo de agenda y no a una aplicación completa bajo carga concurrente.
+En el Sprint 2 se aceptaron las historias #22, #8 y #9, con 3, 5 y 5 puntos respectivamente.
 
-Las cifras definitivas se actualizarán después de la revisión del Sprint 2 y de ejecutar las consultas SQL del Ejercicio 6.
+El requisito no funcional #19 no se contabiliza como completamente entregado, porque su prueba corresponde a una simulación del núcleo de agenda y no a una aplicación completa bajo carga concurrente.
 
-**Justificación de las calificaciones de mi cliente:**
+Las métricas corresponden al cierre tardío del 29 de noviembre de 2026.
+
+**Evidencia:**
+
+- [Consultas SQL](../metricas/consultas_s2.sql)
+- [Fotografía del Sprint 1](../metricas/tablero.tsv)
+- [Fotografía del Sprint 2](../metricas/tablero_s2.tsv)
+- [Revisión y métricas finales](14_cierre_v1.md)
 
 ### Relación PO–cliente: 8/10
 
@@ -196,7 +204,7 @@ Considero que Don Rogelio podría otorgar una calificación de 8 porque el cambi
 
 Además, se conservaron los requisitos anteriores y se verificó que el nuevo porcentaje no afectara las otras reglas de cancelación.
 
-No otorgaría una calificación perfecta debido a que todavía existen historias pendientes.
+No otorgaría una calificación perfecta debido a las historias pendientes y al retraso en el cierre del sprint.
 
 ### Relación equipo–cliente: 7/10
 
@@ -210,13 +218,14 @@ Estas calificaciones representan una evaluación hipotética desde la perspectiv
 
 La relación más débil es PO–equipo, medida mediante la velocidad del periodo.
 
-En el Sprint 1 solamente se entregaron 3 de los 17 puntos comprometidos.
-
-Aunque existe una mejora técnica durante el Sprint 2, la planeación de 30 puntos continúa siendo demasiado ambiciosa frente a la velocidad anterior.
+A pesar de mejorar del 17.65 % al 43.33 %, todavía existe una diferencia considerable entre el trabajo comprometido y el entregado.
 
 Para mejorar esta relación establecería compromisos más realistas, dividiría las historias grandes, verificaría la capacidad antes de iniciar cada sprint y revisaría diariamente el progreso.
 
 También involucraría al PO en la resolución de dudas y en la negociación del alcance.
+
+La velocidad observada de 13 SP servirá como referencia inicial para el siguiente sprint, considerando que deberá revisarse según la capacidad disponible.
+
 
 ## 13.5 Las estrategias
 
